@@ -89,7 +89,6 @@ If you use any of the following packages in your research, please consider citin
 > "A Tidy Data Model for Natural Language Processing using cleanNLP."
 > *The R Journal*, 9(2), 1-20.
 
-
 **dgof:**
 
 > Arnold, Taylor, John W. Emerson (2011).
